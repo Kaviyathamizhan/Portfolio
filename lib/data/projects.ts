@@ -30,6 +30,35 @@ export const projectsData: Project[] = [
     status: 'Completed',
   },
   {
+    id: 'veritas-ops',
+    name: 'VeritasOps — Evidence-Grounded Agentic RAG',
+    tagline:
+      'Hybrid BM25 + dense RRF retrieval, LangGraph corrective loops, and verified GitHub citations',
+    description:
+      'Engineered an evidence-grounded agentic RAG workbench for software repository investigation featuring BM25Plus + dense RRF retrieval, LangGraph bounded corrective loops (≤3 attempts), claim-level verification, and explicit abstention. Powered by FastAPI, Streamlit, Qdrant, and persistent SQLite caching under a 30.0 MB peak ablation RSS footprint.',
+    role: 'AI Systems Engineer',
+    metric: {
+      label: 'Citation Precision • 0% Hallucination',
+      value: '100%',
+      description:
+        '100% citation precision, 100% abstention accuracy & 30.0 MB peak RSS across 20-question ablation',
+    },
+    stack: [
+      { name: 'Python', category: 'Language' },
+      { name: 'LangGraph', category: 'Framework' },
+      { name: 'FastAPI', category: 'Framework' },
+      { name: 'Qdrant', category: 'Database' },
+      { name: 'SQLite', category: 'Database' },
+      { name: 'Streamlit', category: 'Framework' },
+      { name: 'Groq & Gemini', category: 'Cloud' },
+      { name: 'Docker', category: 'Tool' },
+    ],
+    github: 'https://github.com/Kaviyathamizhan/Veritas_Ops',
+    image: '/images/projects/veritas-ops.png',
+    featured: true,
+    status: 'Completed',
+  },
+  {
     id: 'energy-optimization-platform',
     name: 'AI-Driven Energy Optimization Platform',
     tagline:
@@ -52,31 +81,6 @@ export const projectsData: Project[] = [
     github: 'https://github.com/Kaviyathamizhan',
     image: '/images/projects/energy.png',
     featured: true,
-    status: 'Completed',
-  },
-  {
-    id: 'bert-brand-monitoring',
-    name: 'BERT Brand Monitoring & Emotion API',
-    tagline:
-      'Fine-tuned Transformer service delivering structured sentiment analytics via RESTful APIs',
-    description:
-      'Improved brand monitoring accuracy by fine-tuning BERT architectures for multi-class sentiment classification and emotion detection on enterprise social media datasets. Packaged and deployed the model as a high-throughput FastAPI RESTful service delivering structured JSON outputs.',
-    role: 'ML Intern',
-    metric: {
-      label: 'API Latency',
-      value: '< 45ms',
-      description: 'Structured JSON RESTful inference endpoint speed',
-    },
-    stack: [
-      { name: 'PyTorch', category: 'Library' },
-      { name: 'Transformers', category: 'Library' },
-      { name: 'BERT', category: 'Library' },
-      { name: 'FastAPI', category: 'Framework' },
-      { name: 'Docker', category: 'Tool' },
-    ],
-    github: 'https://github.com/Kaviyathamizhan',
-    image: '/images/projects/bert.png',
-    featured: false,
     status: 'Completed',
   },
   {
@@ -111,6 +115,31 @@ export const projectsData: Project[] = [
 ]
 
 export const supportingProjectsData: Project[] = [
+  {
+    id: 'bert-brand-monitoring',
+    name: 'BERT Brand Monitoring & Emotion API',
+    tagline:
+      'Fine-tuned Transformer service delivering structured sentiment analytics via RESTful APIs',
+    description:
+      'Improved brand monitoring accuracy by fine-tuning BERT architectures for multi-class sentiment classification and emotion detection on enterprise social media datasets. Packaged and deployed the model as a high-throughput FastAPI RESTful service delivering structured JSON outputs.',
+    role: 'ML Intern',
+    metric: {
+      label: 'API Latency',
+      value: '< 45ms',
+      description: 'Structured JSON RESTful inference endpoint speed',
+    },
+    stack: [
+      { name: 'PyTorch', category: 'Library' },
+      { name: 'Transformers', category: 'Library' },
+      { name: 'BERT', category: 'Library' },
+      { name: 'FastAPI', category: 'Framework' },
+      { name: 'Docker', category: 'Tool' },
+    ],
+    github: 'https://github.com/Kaviyathamizhan',
+    image: '/images/projects/bert.png',
+    featured: false,
+    status: 'Completed',
+  },
   {
     id: 'predictive-maintenance',
     name: 'Predictive Maintenance of Industrial Machinery',

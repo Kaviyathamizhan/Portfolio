@@ -18,7 +18,7 @@ import {
   X,
 } from 'lucide-react'
 import { GitHubIcon, LinkedInIcon } from '@/components/shared/Icons'
-import { personalData, projectsData, researchData } from '@/lib/data'
+import { personalData, projectsData, supportingProjectsData, researchData } from '@/lib/data'
 
 interface CommandItem {
   id: string
@@ -151,7 +151,7 @@ export function CommandPalette() {
       icon: <Mail className="w-4 h-4 text-primary" />,
       action: () => navigateTo(`https://mail.google.com/mail/?view=cm&fs=1&to=${personalData.email}`),
     },
-    ...projectsData.map((p) => ({
+    ...[...projectsData, ...supportingProjectsData].map((p) => ({
       id: `project-${p.id}`,
       label: p.name,
       category: 'Projects' as const,
